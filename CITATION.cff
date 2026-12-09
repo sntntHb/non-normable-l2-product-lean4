@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Negative Resolution of Oertel's Problem 2.4 on Non-Normable $\mathfrak{L}_2$ Product Ideals (arXiv:0711.4132)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/non-normable-l2-product-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-09"
