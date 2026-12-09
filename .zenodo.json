@@ -1,0 +1,23 @@
+{
+  "title": "Negative Resolution of Oertel's Problem 2.4 on Non-Normable $\\mathfrak{L}_2$ Product Ideals (arXiv:0711.4132)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) formalization disproving Problem 2.4 (source/main.tex, Section 2, lines 312–314) of F. Oertel, A Short Note on some open problems in the geometry of operator ideals (arXiv:0711.4132; Positivity 13 (2009), 299–306).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:0711.4132",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
