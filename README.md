@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4725](https://img.shields.io/badge/unsolved--science-PR%20%234725-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4725)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990806.svg)](https://doi.org/10.5281/zenodo.24990806)
+[![Verify Lean 4](https://github.com/sntntHb/non-normable-l2-product-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/non-normable-l2-product-lean4/actions/workflows/verify.yml)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) formalization disproving **Problem 2.4** (`source/main.tex`, Section 2, lines 312–314) of F. Oertel, *A Short Note on some open problems in the geometry of operator ideals* (`arXiv:0711.4132`; *Positivity* **13** (2009), 299–306).
 
